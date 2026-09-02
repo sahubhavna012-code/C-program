@@ -3,7 +3,7 @@
 int main() {
     int a[10][10], b[10][10], c[10][10];
     int r, col, i, j;
-    printf("Enter no. of rows and columns: ");
+    
     scanf("%d%d", &r, &col);
 
     for(i=0;i<r;i++)
